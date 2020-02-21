@@ -1,4 +1,4 @@
-### We are having an issue when we first boot the app (i.e, once a user has just started the app). On the next boots, it starts correctly, but without any Push Notification.
+### We are having an issue when we first boot the app (i.e, once a user has just started the app). On the next boots, it starts correctly.
 <details>
   <summary>An error occurred because the SDK was not initialized in the Application class</summary>
 

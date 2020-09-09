@@ -63,7 +63,7 @@ To localize chat in your application or to change its texts, you will need to ad
 	<string name="hc_tech_chat_rating_sent">Please rate this chat</string>
 	<string name="hc_tech_chat_rating_sent_push">Please rate this chat</string>
 	<string name="hc_tech_chat_rated">Chat rated %s</string>
-	<string name="hc_tech_chat_marked_by">Chat marked %s by %s</string>
+	<string name="hc_tech_chat_marked_by">Chat marked %1$s by %2$s</string>
 	<string name="hc_tech_chat_marked_as">Chat marked %s</string>
 	<string name="hc_tech_someone_closed_chat">%s closed this chat</string>
 	<string name="hc_closed">Closed</string>

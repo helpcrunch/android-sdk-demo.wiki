@@ -27,3 +27,14 @@ public class App extends MultiDexApplication {
 ```
 It should work according to all the laws of the universe.   
 </details>
+
+### The size of the SDK is too large. I noticed that the emoji font file takes up a lot. How can I remove it?
+<details>
+  <summary>Just exclude this library from dependencies</summary>
+
+```Groovy
+implementation ('com.helpcrunch:chat-sdk:3.x.x'){
+    exclude group: "androidx.emoji", module: "emoji-bundled"
+}
+```
+</details>

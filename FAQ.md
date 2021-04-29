@@ -17,7 +17,6 @@ public class App extends MultiDexApplication {
         super.onCreate();
 
         HelpCrunch.initialize(
-                this,
                 ORGANIZATION,
                 APP_ID,
                 SECRET
@@ -28,13 +27,31 @@ public class App extends MultiDexApplication {
 It should work according to all the laws of the universe.   
 </details>
 
-### The size of the SDK is too large. I noticed that the emoji font file takes up a lot. How can I remove it?
+### App doesn't compile when using Okhttp v4
 <details>
-  <summary>Just exclude this library from dependencies</summary>
+  <summary>Use OkHttp version strictly 3.12.13</summary>
 
 ```Groovy
-implementation ('com.helpcrunch:chat-sdk:3.x.x'){
-    exclude group: "androidx.emoji", module: "emoji-bundled"
+implementation("com.squareup.okhttp3:okhttp") {
+    version {
+        strictly '3.12.13'
+    }
 }
+implementation("com.squareup.okhttp3:logging-interceptor") {
+    version {
+        strictly '3.12.13'
+    }
+}
+```
+</details>
+
+### Files and images are not loading
+<details>
+  <summary>You need to add our CDN service to your `network-security-config` file</summary>
+
+```XML
+<domain-config cleartextTrafficPermitted="true">
+    <domain includeSubdomains="true">ucarecdn.com</domain>
+</domain-config>
 ```
 </details>
